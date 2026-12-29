@@ -15,15 +15,16 @@
 
 ### [PrithviNet](https://github.com/Redhair-Shannks/EARTHNET): pollution monitoring for control boards
 
-Factories file emission reports, officers act on violations, and citizens check the air near them. I co-built the platform and built its AI document assistant with Claude Code.
+Pollution boards have to know which factories are breaking the limits, and act on it. PrithviNet puts the state, its regional officers, factories and citizens on one platform. Co-built with a teammate.
 
-- **Answers with proof:** ask about a permit, a report or a scanned notice in English or Hindi. The assistant cites the file and page, or says "not found" instead of guessing.
-- **Hybrid search:** it combines keyword and meaning-based search, then reranks the results to the best 5 passages. Each factory can search only its own files.
-- **Tested:** [41 automated tests](https://github.com/Redhair-Shannks/EARTHNET/tree/main/pollution%20chatbot/backend/tests), plus [34 questions](https://github.com/Redhair-Shannks/EARTHNET/blob/main/pollution%20chatbot/README.md#how-not-found-works-and-what-the-thresholds-can-and-cannot-do) on when to answer and when to refuse. The larger reranker made 29 right calls. The smaller one made 23, but took 7 seconds on a laptop instead of 79.
-- **The platform:** 70 REST endpoints, 4 user roles, live maps, automatic violation alerts and compliance scores updated every night.
+- **A dashboard for each role:** the state sees every region, and officers approve and inspect the factories in theirs. Factories file reports and track their score, and citizens check the air and report pollution.
+- **Automatic compliance checks:** every report is checked against the limits, and violations raise alerts. Scheduled jobs update each factory's score every night and flag any that didn't report.
+- **Maps, forecasts and planning:** a live map of factories and monitoring stations, a 72-hour air-quality forecast, and a simulator that shows what an emission cut would do.
+- **The backend:** 70 REST endpoints with login and role checks, and 10 MongoDB aggregation pipelines behind the dashboards.
+- **Document assistant:** answers questions from uploaded permits and reports, and cites the page. I built it with Claude Code. [In testing](https://github.com/Redhair-Shannks/EARTHNET/blob/main/pollution%20chatbot/README.md#how-not-found-works-and-what-the-thresholds-can-and-cannot-do), its larger reranker made 29 of 34 right calls on when to answer.
 
-React, Node.js, MongoDB, FastAPI, Gemini, Chroma<br>
-**[Live demo](https://earthnet-main-frontend.vercel.app/landing/index.html) · [Code](https://github.com/Redhair-Shannks/EARTHNET) · [How the assistant works](https://github.com/Redhair-Shannks/EARTHNET/blob/main/pollution%20chatbot/README.md)**
+React, Node.js, Express, MongoDB, FastAPI, Gemini<br>
+**[Live demo](https://earthnet-main-frontend.vercel.app/landing/index.html) · [Demo video](https://drive.google.com/file/d/1VYqUQ3ZgPPaINQ9DfDLxsfyzH_QdJEQp/view) · [Code](https://github.com/Redhair-Shannks/EARTHNET)**
 
 <br clear="both">
 
