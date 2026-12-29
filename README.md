@@ -41,30 +41,6 @@ A care companion for people with dementia, co-built with my team. Reminders in H
 [Demo video](https://drive.google.com/file/d/14MgIlDpJ47PESBVyKJyUGTfY6MMNbhMz/view) · [Code](https://github.com/Redhair-Shannks/NeuroLink)
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Redhair-Shannks/event-ticket-booking"><img src="./assets/encore.png" width="100%" alt="Encore events page with ticket cards"></a>
-
-### [Encore](https://github.com/Redhair-Shannks/event-ticket-booking)
-
-Event ticket booking, written test-first with Claude Code. 253 automated tests cover 99% of backend statements.
-
-`TypeScript` `Express 5` `SQLite` `React 19` `Vitest`
-
-[Code and test report](https://github.com/Redhair-Shannks/event-ticket-booking)
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Redhair-Shannks/Carbon-Emissions"><img src="./assets/carbonsight.png" width="100%" alt="CarbonSight emissions dashboard"></a>
-
-### [CarbonSight](https://github.com/Redhair-Shannks/Carbon-Emissions)
-
-Greenhouse-gas reporting for Scope 1 and 2 emissions. Every record stays linked to the exact emission factor it was calculated with.
-
-`FastAPI` `PostgreSQL` `React` `Docker` `GitHub Actions`
-
-[Live demo](https://carbonsight-dashboard.onrender.com) · [Code](https://github.com/Redhair-Shannks/Carbon-Emissions)
-</td>
-</tr>
 </table>
 
 ## Where I've worked
