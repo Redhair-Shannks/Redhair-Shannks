@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
-  <img src="./assets/banner-light.svg" width="100%" alt="Udit Bhatt, final-year B.Tech at IIIT Naya Raipur. I build AI products end to end, then test whether their answers can be trusted.">
+  <img src="./assets/banner-light.svg" width="100%" alt="Udit Bhatt, final-year B.Tech at IIIT Naya Raipur. I build full-stack products and AI features for pollution control, dementia care and farming.">
 </picture>
 </p>
 
